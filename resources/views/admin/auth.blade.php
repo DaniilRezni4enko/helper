@@ -1,0 +1,11 @@
+<link href="\resources\css\app.css" rel="stylesheet" type="text/css">
+<div class="login">
+    <h1>Приветствуем в админ-панели Helper</h1>
+    <form method="post" action="{{route('admin_auth_process')}}">
+        @csrf
+        <input type="text" class="log" name="login" placeholder="Login" required="required" >
+        <input type="password" class="pass" name="password" placeholder="Password" required="required" />
+        <button type="submit" id="enter" class="btn btn-primary btn-block btn-large">Войти</button>
+        <script src="/resources/js/user/auth.js"></script>
+    </form>
+</div>
